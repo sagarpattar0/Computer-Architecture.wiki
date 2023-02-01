@@ -15,4 +15,18 @@
 *  Basic performance Equation
 *  Risk-5//8086
 * soc verification
-* backdoor frountdoor verification
+* backdoor frountdoor verification  
+  
+What is cache?
+
+2. What is TLB ?
+
+3. What is the use of page tables ?
+
+4. Virtual address and physical address.
+
+5. How to map memory in cache with the help of address?  
+  
+Cache organization  
+
+Pipeline concept
